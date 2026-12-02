@@ -4,7 +4,7 @@
 
 ## Disclaimers
 - The URL layer in the .xcf references the Monaco typeface, which is not included and not covered by CC0.
-- Not affiliated with the actual Cryptography Incident Review Group.
+- Not affiliated with the actual [Cryptography Incident Review Group](https://cirg.org/).
 
 ---
 
